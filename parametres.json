@@ -1,0 +1,10 @@
+{
+    "debut": "2026-12-22 00:00",
+    "fin": "2027-01-04 05:59",
+    "minutes": 15,
+    "fichier": "mesures.jsonl",
+    "types": {
+        "voiture": "OffStreetParking",
+        "velo": "BikeHireDockingStation"
+    }
+}
